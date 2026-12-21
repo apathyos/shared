@@ -1,6 +1,6 @@
 {
     "name": "@apathyos/shared",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Useful shared entities used among apathyos modules",
     "author": "apathoid",
     "homepage": "https://github.com/apathyos/shared#readme",
