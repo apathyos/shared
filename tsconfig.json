@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "module": "esnext",
+        "moduleResolution": "Bundler",
+        "paths": {
+            "@/*": ["./lib/*"],
+            "#types": ["./lib/types"],
+            "#types/*": ["./lib/types/*"],
+            "@utils/*": ["./lib/utils/*"],
+        },
+    },
+}

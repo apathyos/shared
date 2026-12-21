@@ -1,0 +1,16 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "rootDir": "./lib",
+        "outDir": "./dist",
+        "noEmit": false,
+        "emitDeclarationOnly": false,
+        "declaration": true,
+        "declarationMap": true,
+        "sourceMap": true,
+    },
+    "include": ["lib/**/*.ts", "lib/**/*.tsx"],
+    "exclude": ["node_modules", "dist"],
+}
